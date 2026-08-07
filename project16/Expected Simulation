@@ -1,0 +1,15 @@
+Time=0  | Enable=0 | Motion=0 | TempHigh=0 | ManualLight=0 | ManualFan=0 | Light=0 | Fan=0
+
+Time=20 | Enable=1 | Motion=0 | TempHigh=0 | ManualLight=0 | ManualFan=0 | Light=0 | Fan=0
+
+Time=30 | Enable=1 | Motion=1 | TempHigh=0 | ManualLight=0 | ManualFan=0 | Light=1 | Fan=0
+
+Time=40 | Enable=1 | Motion=0 | TempHigh=0 | ManualLight=0 | ManualFan=0 | Light=0 | Fan=0
+
+Time=50 | Enable=1 | Motion=0 | TempHigh=1 | ManualLight=0 | ManualFan=0 | Light=0 | Fan=1
+
+Time=70 | Enable=1 | Motion=0 | TempHigh=0 | ManualLight=1 | ManualFan=0 | Light=1 | Fan=0
+
+Time=80 | Enable=1 | Motion=0 | TempHigh=0 | ManualLight=1 | ManualFan=1 | Light=1 | Fan=1
+
+Time=100 | Enable=0 | Motion=0 | TempHigh=0 | ManualLight=0 | ManualFan=0 | Light=0 | Fan=0
